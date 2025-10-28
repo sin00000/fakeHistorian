@@ -1,0 +1,21 @@
+body {
+    user-select: none;
+    font-size: 20px;
+    text-align: center;
+}
+
+.u {
+    width: 300px;
+    height: 40px;
+    color: brown;
+
+}
+
+.name {
+    width: 200px;
+    font-size: 25px;
+}
+
+#ti {
+    font-size: 70px;
+}
